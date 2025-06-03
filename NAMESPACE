@@ -1,0 +1,8 @@
+exportPattern("^[[:alpha:]]+")
+importFrom(dplyr, "%>%", "group_by", "mutate", "ungroup", "select", "left_join", "full_join", "rename")
+importFrom(purrr, "map", "safely", "map_lgl", "walk", "discard", "reduce")
+importFrom(readr, "read_csv", "cols", "col_factor", "col_double")
+importFrom(stringr, "str_match")
+importFrom(tibble, "tibble")
+importFrom(stats, "mad", "median", "sd")
+importFrom(MASS, "rlm")
