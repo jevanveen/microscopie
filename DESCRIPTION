@@ -1,10 +1,13 @@
 Package: microscopie
 Type: Package
 Title: Graphing and Analysis of Fluroescent Microscopy images 
-Version: 0.1.2
+Version: 0.1.4
 Author: Ed van Veen
 Maintainer: Ed van Veen <jevanveen@alum.mit.edu>
 Description: Package for importing CSVs produced by imagej based quantification, placing in tidy format, and calculating normalization scores for graphing.
 License: MIT
 Encoding: UTF-8
 LazyData: true
+Imports: 
+  tidyverse,
+  lubridate
